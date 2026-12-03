@@ -20,9 +20,31 @@ html {
   background-repeat: repeat;
   background-position: top left;
   background-color: #221912;
-  
-  scrollbar-width: none;
-  -ms-overflow-style: none;
+
+	cursor: url('images/template/custom_cursor.png'), auto;
+
+  /* Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: var(--dourado-escuro) var(--tinta);
+}
+
+/* Chrome, Safari, new Edge */
+html::-webkit-scrollbar {
+  width: 10px;
+}
+
+html::-webkit-scrollbar-track {
+  background: var(--tinta);
+}
+
+html::-webkit-scrollbar-thumb {
+  background: var(--dourado-escuro);
+  border-radius: 5px;
+  border: 2px solid var(--tinta);   /* creates inset padding illusion */
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: var(--dourado);
 }
 
 html::-webkit-scrollbar {
@@ -37,10 +59,17 @@ body {
   flex-direction: column;
 }
 
+@media (min-width: 768px) and (min-height: 500px) {
+  body {
+    max-width: min(100%, calc(100svh * 4 / 3));
+    margin-inline: auto;
+  }
+}
+
 /* Cabeçalho */
 header {
   height: var(--altura-cabecalho);
-  background-image: url('images/template/header_portal.jpg');
+  background-image: url('images/template/header_portal.png');
   background-size: min(calc(100vh * 16 / 11), 100%) 100%;
   background-position: center;
   background-repeat: no-repeat;
@@ -105,11 +134,11 @@ nav a.ativo::after { transform: scaleX(1); }
 /* Corpo */
 main {
   flex: 1;
-  background-image: url('images/template/body_portal.jpg');
+  background-image: url('images/template/body_portal.png');
   background-size: min(calc(100vh * 16 / 11), 100%) auto;
   background-position: center top;
   background-repeat: repeat-y;
-  padding: 10px 80px 70px;
+  padding: 10px 80px 20px;
 }
 
 .secao {
@@ -529,12 +558,9 @@ main {
 /* Rodapé */
 footer {
   height: var(--altura-rodape);
-  background: var(--tinta);
-  border-top: 1px solid var(--dourado-escuro);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 60px;
   flex-shrink: 0;
 }
 
