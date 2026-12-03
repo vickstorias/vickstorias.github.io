@@ -50,6 +50,17 @@ window.GALLERY_DATA = [
     descricao: 'Acervo particular',
     etiqueta: 'Galeria.'
   },
+  {
+    tipo: 'pintura', id: 'g23',
+    titulo: 'E viva o Rei Momo',
+    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '17cmx17cm',
+    imagem: 'images/img_momo.jpg',
+    imagensModal: ['images/img_momo.jpg'],
+    precoOculto: '',
+    disponibilidade: 'Disponível',
+    descricao: 'Pintura participante das exposições: Impar Par em 2025 e É carnaval em Curitiba em 2026',
+    etiqueta: 'Galeria.'
+  },
 
   {
     tipo: 'pintura', id: 'g3',
