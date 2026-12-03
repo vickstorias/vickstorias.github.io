@@ -105,8 +105,8 @@ nav {
 
 nav a {
   font-family: 'Cinzel', serif;
-  font-size: 0.95rem;
-  font-weight: 400;
+  font-size: 1.15rem;
+  font-weight: 900;
   letter-spacing: 0.25em;
   text-transform: uppercase;
   color: #a8916e;
@@ -487,6 +487,9 @@ main {
   line-height: 1.85;
   color: #3a2e24;
   margin-bottom: 20px;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 .sobre-contato {
@@ -502,6 +505,7 @@ main {
   text-transform: uppercase;
   color: var(--dourado);
   margin-bottom: clamp(10px, 1.6vw, 14px);
+  font-weight: 900;
 }
 
 .sobre-contato .intro {
@@ -527,6 +531,7 @@ main {
   text-transform: uppercase;
   color: var(--dourado-escuro);
   margin-bottom: 6px;
+  font-weight: 900;
 }
 
 .sobre-contato .item .campo svg {
