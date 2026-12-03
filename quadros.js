@@ -3,9 +3,13 @@ window.GALLERY_DATA = [
   
  
     {
+    tipo: 'texto',
+    html: '"(...) retratar o costume como uma afronta às normas sociais vai além de mostrar a beleza da tradição por meio da técnica, que Velazquez domina, mas passa a expressar pela arte, a fluidez do próprio costume. A artista dá prioridade aos detalhes do cotidiano, como uma dissecação da estrutura interna que permeia o que é identidade, ao criar uma obra colorida e consequentemente viva tal qual seu tema.(...)" Critica de Alba Olinto, realizada no contexto de participação do CUBIC 2026.'
+  },
+	{
     tipo: 'pintura', id: 'g10',
     titulo: 'No meio',
-    ano: '2026', tecnica: 'Óleo sobre tela, Chapa de cobre gravurada e tule', dimensoes: '—',
+    ano: '2026', tecnica: 'Óleo sobre tela, Chapa de cobre gravurada e tule', dimensoes: '25cmx25cm',
     imagem: 'images/IMG_0527.jpg',
     imagensModal: ['images/IMG_0527.jpg'],
     precoOculto: '',
@@ -15,8 +19,8 @@ window.GALLERY_DATA = [
   },
     {
     tipo: 'pintura', id: 'g9',
-    titulo: 'Sobre',
-    ano: '2026', tecnica: 'Óleo sobre tela e fio dourado com continhas', dimensoes: '—',
+    titulo: 'Bicho raro',
+    ano: '2026', tecnica: 'Óleo sobre tela e fio dourado com continhas', dimensoes: '20cmx30cm',
     imagem: 'images/IMG_0520.jpg',
     imagensModal: ['images/IMG_0520.jpg'],
     precoOculto: '',
@@ -27,74 +31,59 @@ window.GALLERY_DATA = [
    {
     tipo: 'pintura', id: 'g5',
     titulo: 'Chajá',
-    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '—',
+    ano: '2026', tecnica: 'Óleo sobre tela, tule e franja de tecido', dimensoes: '30cmx30cm',
     imagem: 'images/IMG_0537.jpg',
     imagensModal: ['images/IMG_0537.jpg'],
     precoOculto: '',
     disponibilidade: '',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: '',
     etiqueta: 'Galeria.'
   },
   {
     tipo: 'pintura', id: 'g2',
     titulo: 'Murguista',
-    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '—',
+    ano: '2026', tecnica: 'Óleo sobre tela e renda', dimensoes: '10cmx10cm',
     imagem: 'images/IMG_0559.jpg',
     imagensModal: ['images/IMG_0559.jpg'],
-    precoOculto: 'R$ 4.500',
+    precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.<br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua',
+    descricao: 'Acervo particular',
     etiqueta: 'Galeria.'
-  },
-
-  {
-    tipo: 'texto',
-    html: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.<br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
   },
 
   {
     tipo: 'pintura', id: 'g3',
     titulo: 'Sem título',
-    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '—',
+    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '20cmx20cm',
     imagem: 'images/IMG_0557.jpg',
     imagensModal: ['images/IMG_0557.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: '',
     etiqueta: 'Galeria.'
   },
  
- 
- 
- 
-  
-
-  {
-    tipo: 'texto',
-    html: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.<br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
-  },
-
   
   {
     tipo: 'pintura', id: 'g11',
     titulo: 'Pra dar sorte',
-    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '—',
+    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '20cmx30cm',
     imagem: 'images/IMG_0530.jpg',
     imagensModal: ['images/IMG_0530.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: '',
     etiqueta: 'Galeria.'
   },
    {
     tipo: 'pintura', id: 'g4',
     titulo: 'Sem título',
-    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '—',
+    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '20cmx30cm',
     imagem: 'images/IMG_0545.jpg',
     imagensModal: ['images/IMG_0545.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: '',
     etiqueta: 'Galeria.'
   },
   {
@@ -105,34 +94,18 @@ window.GALLERY_DATA = [
     imagensModal: ['images/imagem_ (6).JPG'],
     precoOculto: '',
     disponibilidade: 'Indisponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: 'Acervo particular. Pintura participante do Circuito Universitario da Bienal Internacional de Curitiba (2026) com o projeto "Como construir um Carnaval".',
     etiqueta: 'Galeria.'
-  },
-  {
-    tipo: 'pintura', id: 'g12',
-    titulo: 'Homem Homem',
-    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '—',
-    imagem: 'images/imagem_ (2).JPG',
-    imagensModal: ['images/imagem_ (2).JPG'],
-    precoOculto: '',
-    disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
-    etiqueta: 'Galeria.'
-  },
-
-  {
-    tipo: 'texto',
-    html: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.<br><br>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
   },
   {
     tipo: 'pintura', id: 'g15',
     titulo: 'Como un Diablo',
-    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '—',
+    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '17cmx17cm',
     imagem: 'images/IMG_0549.jpg',
     imagensModal: ['images/IMG_0549.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: '',
     etiqueta: 'Galeria.'
   },
 
@@ -140,34 +113,34 @@ window.GALLERY_DATA = [
   {
     tipo: 'pintura', id: 'g14',
     titulo: 'Despierta Divina',
-    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '—',
+    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '60cmx100cm',
     imagem: 'images/IMG_0843.jpg',
     imagensModal: ['images/IMG_0843.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: 'Pintura participante do Circuito Universitario da Bienal Internacional de Curitiba (2026) com o projeto "Como construir um carnaval".',
     etiqueta: 'Galeria.'
   },
   {
     tipo: 'pintura', id: 'g8',
     titulo: 'Carnaval',
-    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '—',
+    ano: '2026', tecnica: 'Gravura em agua-forte e agua-tinta', dimensoes: '—',
     imagem: 'images/imagem_ (13).JPG',
     imagensModal: ['images/imagem_ (13).JPG'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: 'Gravura participante do Circuito Universitario da Bienal Internacional de Curitiba 2026 com o projeto "Como construir um Carnaval".',
     etiqueta: 'Galeria.'
   },
   {
     tipo: 'pintura', id: 'g17',
-    titulo: 'Linhas Linhas',
-    ano: '2026', tecnica: 'Óleo sobre tela', dimensoes: '—',
+    titulo: 'Sem titulo',
+    ano: '2026', tecnica: 'Gravura em ponta-seca', dimensoes: '—',
     imagem: 'images/imagem_ (5).JPG',
     imagensModal: ['images/imagem_ (5).JPG'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: 'Gravura participante do Circuito Universitario da Bienal Internacional de Curitiba (2026) com o projeto "Como construir um Carnaval".',
     etiqueta: 'Galeria.'
   },
    {
@@ -178,7 +151,7 @@ window.GALLERY_DATA = [
     imagensModal: ['images/imagem_ (12).JPG'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: 'Pintura participante do Circuito Universitario da Bienal Internacional de Curitiba (2026) com o projeto "Como construir um Carnaval".',
     etiqueta: 'Galeria.'
   },
  
@@ -191,7 +164,7 @@ window.GALLERY_DATA = [
     imagensModal: ['images/IMG_0538.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: '',
     etiqueta: 'Galeria.'
   },
 
@@ -203,7 +176,7 @@ window.GALLERY_DATA = [
     imagensModal: ['images/IMG_0566.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: '',
     etiqueta: 'Galeria.'
   },
   
@@ -215,7 +188,7 @@ window.GALLERY_DATA = [
     imagensModal: ['images/Pintura 20201024_1.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: '',
     etiqueta: 'Galeria.'
   },
    {
@@ -226,7 +199,7 @@ window.GALLERY_DATA = [
     imagensModal: ['images/DSC_0035.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: '',
     etiqueta: 'Galeria.'
   },
   
@@ -238,7 +211,7 @@ window.GALLERY_DATA = [
     imagensModal: ['images/DSC_0881.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    descricao: '',
     etiqueta: 'Galeria.'
   },
 
