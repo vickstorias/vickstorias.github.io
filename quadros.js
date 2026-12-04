@@ -132,7 +132,7 @@ window.GALLERY_DATA = [
     imagensModal: ['images/img_momo.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Pintura participante das exposições: Impar Par (Curitiba, 2025) e É carnaval em Curitiba (Curitiba, 2026).',
+    descricao: 'Pintura participante das exposições: Impar Par (Curitiba, 2026) e É carnaval em Curitiba (Curitiba, 2026).',
     etiqueta: 'Galeria.'
   },
 {
@@ -143,7 +143,7 @@ window.GALLERY_DATA = [
     imagensModal: ['images/img_carnaval.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Pintura participante das exposições: Impar Par (Curitiba, 2025) e É carnaval em Curitiba (Curitiba, 2026).',
+    descricao: 'Pintura participante das exposições: Impar Par (Curitiba, 2026) e É carnaval em Curitiba (Curitiba, 2026).',
     etiqueta: 'Galeria.'
   },
   {
@@ -154,7 +154,7 @@ window.GALLERY_DATA = [
     imagensModal: ['images/imagem_ (6).JPG'],
     precoOculto: '',
     disponibilidade: 'Acervo particular',
-    descricao: 'Pintura participante do Circuito Universitario da Bienal Internacional de Curitiba (2026) com o projeto "Como construir um Carnaval" e das exposições: Impar Par (Curitiba, 2025) e É carnaval em Curitiba (Curitiba, 2026)',
+    descricao: 'Pintura participante do Circuito Universitario da Bienal Internacional de Curitiba (2026) com o projeto "Como construir um Carnaval" e das exposições: Impar Par (Curitiba, 2026) e É carnaval em Curitiba (Curitiba, 2026)',
     etiqueta: 'Galeria.'
   },
  {
@@ -165,7 +165,7 @@ window.GALLERY_DATA = [
     imagensModal: ['images/IMG_0843.jpg'],
     precoOculto: '',
     disponibilidade: 'Disponível',
-    descricao: 'Pintura participante do Circuito Universitario da Bienal Internacional de Curitiba (2026) com o projeto "Como construir um carnaval" e da exposição  Impar Par (Curitiba, 2025).',
+    descricao: 'Pintura participante do Circuito Universitario da Bienal Internacional de Curitiba (2026) com o projeto "Como construir um carnaval" e da exposição  Impar Par (Curitiba, 2026).',
     etiqueta: 'Galeria.'
   },
   {
@@ -329,7 +329,7 @@ window.GALLERY_DATA = [
   },
   
    {
-    tipo: 'pintura', id: 'g31',
+    tipo: 'pintura', id: 'g_desalambrar',
     titulo: 'A desalambrar',
     ano: '2024', tecnica: 'Óleo sobre tela', dimensoes: '60cmx90cm',
     imagem: 'images/DSC_0881.jpg',
@@ -353,7 +353,7 @@ window.GALLERY_DATA = [
    {
     tipo: 'pintura', id: 'g34',
     titulo: 'Vigiada',
-    ano: '2023', tecnica: 'Óleo sobre tela', dimensoes: '',
+    ano: '2023', tecnica: 'Óleo sobre tela', dimensoes: '30cmx40cm',
     imagem: 'images/img_ouro.jpg',
     imagensModal: ['images/img_ouro.jpg'],
     precoOculto: '',
@@ -375,7 +375,7 @@ window.GALLERY_DATA = [
    {
     tipo: 'pintura', id: 'g36',
     titulo: 'Sem título',
-    ano: '2022', tecnica: 'Óleo sobre tela', dimensoes: '',
+    ano: '2022', tecnica: 'Óleo sobre tela', dimensoes: '40cmx60cm',
     imagem: 'images/img_lagrimas.jpg',
     imagensModal: ['images/img_lagrimas.jpg'],
     precoOculto: '',
